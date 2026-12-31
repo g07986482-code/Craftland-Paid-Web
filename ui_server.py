@@ -593,7 +593,7 @@ class LauncherController:
             self._queue_jwt_check(added_uids)
         return {"added": added, "skipped": skipped, "skipped_banned": skipped_banned, "total": len(merged)}
 
-    JWT_API_URL = "https://ff-jwt-api.lovable.app/api/public/token"
+    JWT_API_URL = "https://masterofcjwt.vercel.app/token"
 
     def _jwt_api_ok(self, uid, pwd):
         # True = API ne JWT token diya (account rakho),
